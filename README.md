@@ -246,5 +246,3 @@ This repository **does not host audio files** and does not claim ownership of th
 <div align="center">
 <sub>Maintained by <a href="https://github.com/synakuno">synakuno</a> · Also check out <a href="https://github.com/synakuno/cover-art-archive">cover-art-archive</a></sub>
 </div>
-<sub>Maintained by <a href="https://github.com/synakuno">synakuno</a> · Also check out <a href="https://github.com/synakuno/cover-art-archive">cover-art-archive</a></sub>
-</div>
