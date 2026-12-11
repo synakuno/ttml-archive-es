@@ -28,7 +28,7 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 **TTML** (*Timed Text Markup Language*) es un estándar basado en XML que, aplicado a la música, supera con creces al formato `.lrc` tradicional:
 
 - **⏱️ Precisión por palabra o sílaba:** Cada palabra tiene su marca exacta de inicio y fin (efecto fluido tipo Apple Music), en lugar de iluminar solo la línea entera.
-- **🎤 Voces múltiples y coros:** Soporta etiquetas nativas para duetos (`v1` / `v2`) y voces de fondo (*background vocals*), diferenciando visualmente quién canta en cada momento.
+- **🎤 Voces múltiples y coros:** Soporta etiquetas nativas para duetos (`v1` / `v2`) y voces de fondo (*background vocals* / `v1000`), diferenciando visualmente quién canta en cada momento.
 - **🌐 Traducciones y lecturas integradas:** Permite guardar la letra original, el *romaji* y la traducción en el mismo archivo sin romper la sincronización.
 
 ### ✨ ¿Qué hay en este archivo?
@@ -36,13 +36,29 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **🎵 Sincronización palabra a palabra (`TTML`):** Tiempos trabajados con precisión para seguir las frases, pausas y matices vocales.
 - **🛠️ Creación y pulido:** Archivos hechos desde cero o corregidos a fondo sobre borradores previos para arreglar desfases, erratas o lecturas.
 - **🌐 Traducción al castellano:** Adaptaciones cuidadas para sonar naturales y respetar el tono de cada tema.
-- **🗂️ Estructura limpia:** Organización por artista y álbum (como *MALICE MIZER* —*La Meilleur Selection*, *Bara no Seidou*— y otros lanzamientos).
+- **🗂️ Estructura limpia:** Organización por artista o franquicia y álbum.
+
+<details>
+<summary><b>📚 Ver catálogo actual del repositorio</b></summary>
+<br>
+
+- **Darling in the FranXX** — *Ending Theme Collection* e *insert songs*
+- **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
+- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas)
+- **Saga DAYS (School Days)** — Repertorio vocal oficial completo (21 pistas):
+  - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
+  - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ y «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan)*
+- **Próximamente:** más lanzamientos de *mothy*, paquetes completos para *Summer Days*, *Cross Days* e *Island Days*, y letras de otras franquicias y grupos.
+
+</details>
+
 
 ### 📖 Cómo usar estos archivos
 
 1. Abre el archivo `.ttml` que quieras en el repositorio y pulsa en el botón **Download raw file** (o clic derecho en `Raw` → *Guardar como...*).
 2. **Para reproductores locales:** Guarda el `.ttml` en la misma carpeta que tu archivo de audio (`.flac`, `.alac`, `.wav`, `.mp3`, etc.) con el **mismo nombre exacto** que la canción.
 3. **Para visualizadores (como BetterLyrics):** Apunta tu carpeta local de letras en los ajustes de la aplicación para que cargue automáticamente los `.ttml` locales por encima de las fuentes online.
+4. **Versiones alternativas / *character covers*:** Si tienes versiones cantadas por otros personajes o mezclas que comparten exactamente el mismo *timing* y letra que la pista original (por ejemplo, los *character covers* de Sekai y Kotonoha en *School Days*), puedes vincular o duplicar el `.ttml` de la versión principal sin necesidad de un archivo aparte.
 
 #### 🔎 ¿No te sale el `.ttml`?
 
@@ -78,20 +94,28 @@ ttml-archive-es/
 
 ### 🤝 ¿Cómo enviar un aporte?
 
-Si creas o mejoras `.ttml` en castellano y quieres sumarlos al archivo, abre un **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** indicando **artista**, **canción**, **álbum** (y la versión/edición si hay varias) y adjunta o pega el archivo `.ttml` codificado en **UTF-8**.
+Si creas o mejoras `.ttml` en castellano y quieres sumarlos al archivo, puedes hacerlo por cualquiera de estas dos vías:
+
+- **Vía Issue (más sencilla):** Abre un **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** indicando **artista**, **canción**, **álbum** (y la versión/edición si hay varias) y adjunta o pega el archivo `.ttml` codificado en **UTF-8**.
+- **Vía Pull Request (si sabes usar Git):** Haz un *fork* del repositorio, añade o corrige los archivos respetando la estructura de carpetas y abre un **Pull Request** hacia `main`.
 
 #### 📋 Reglas y control de calidad
 
 Todo envío se revisa antes de entrar al repositorio siguiendo estas normas:
 
 - **⏱️ Sincronización precisa:** *Timing* palabra a palabra limpio y sin desfases evidentes, comprobado frente a una fuente fiable (`FLAC` / `CD` / máster oficial).
+- **🎤 Convención de agentes vocales (`ttm:agent`):** Cuando la canción lo requiera, separa las voces usando `v1` para la voz principal, `v2` (o `v3` en tríos) para segundas voces, réplicas, ecos o ganchos en otro idioma, y `v1000` para coros o estribillos grupales.
 - **📝 Letra y *romaji*:** Sin erratas groseras ni lecturas sacadas de la manga.
 - **🌐 Traducción natural:** Castellano fluido y coherente; nada de traducciones automáticas pegadas tal cual sin revisión humana.
 - **🔥 Cero censura y fidelidad al original:** A diferencia de otros repositorios que censuran o suavizan el contenido, aquí **se permite el lenguaje soez, malsonante, explícito u oscuro** en las traducciones siempre que la canción original contenga ese lenguaje. Esta política defiende la **libertad de expresión** y el **respeto absoluto a la visión original del artista** *(no se censura nada, pero tampoco se aceptan insultos o vulgaridades gratuitas que no existan en la obra original)*.
-- **🏷️ Créditos y transparencia:** Si has tomado como base un `.ttml` o sincronización previa de otro autor para pulirla o traducirla, indícalo en el Issue para acreditar correctamente el trabajo original.
+- **🏷️ Créditos y transparencia:** Si has tomado como base un `.ttml` o sincronización previa de otro autor para pulirla o traducirla, indícalo en el Issue o PR para acreditar correctamente el trabajo original.
 - **📄 Formato válido:** Código XML/TTML limpio, bien estructurado y guardado en `UTF-8`.
 
 > 🐛 **¿Hay algún error?** Si notas algún desfase, errata o fallo en alguna letra o traducción, abre un **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** y coméntamelo para solucionarlo. Después de todo, soy humano y puedo cometer algún error.
+
+> 🍎 **Tip para usuarios de Apple Music:** ¿Usas Apple Music y quieres tener en tu biblioteca música que no está disponible en su catálogo (como ocurre con *School Days* o *XX:me* en varios territorios)? Puedes importar tus propios ripeos en formato **`ALAC`** o **`MP3`** (además de `AAC`, `WAV` o `AIFF`; si los tienes en `FLAC`, conviértelos antes a `ALAC` para conservar la calidad sin pérdida) a través de la **aplicación de Apple Music para ordenador** (Windows o macOS). Con tu suscripción activa y teniendo marcada la opción **Sincronizar biblioteca** en los ajustes, Apple subirá las pistas a su nube sin coste adicional para que puedas escucharlas en todos tus dispositivos.
+>
+> Aunque Apple Music no lee archivos `.ttml` externos de forma nativa, si reproduces esas pistas subidas desde Apple Music en **Windows (junto a BetterLyrics)** o en **Android (junto a AirLyrics)**, ambos visualizadores reconocerán la canción automáticamente y te mostrarán las letras sincronizadas de este repositorio (solo asegúrate de que las etiquetas de título, artista y álbum de tus archivos coincidan con los metadatos del `.ttml`). **De hecho, esto es justo lo que hago yo desde hace bastante tiempo y va genial.**
 
 ### ⚖️ Aviso legal y de derechos
 
@@ -112,7 +136,7 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 **TTML** (*Timed Text Markup Language*) is an XML-based standard that goes far beyond classic `.lrc` lyric files:
 
 - **⏱️ Word & syllable-level precision:** Every word carries its own start and end timestamp (smooth Apple Music-style playback) instead of line-only highlighting.
-- **🎤 Multi-singer & background vocals:** Native support for duets (`v1` / `v2`) and background vocals, keeping overlapping lines visually distinct.
+- **🎤 Multi-singer & background vocals:** Native support for duets (`v1` / `v2`) and background vocals (`v1000`), keeping overlapping lines visually distinct.
 - **🌐 Built-in translations & readings:** Keeps original lyrics, *romaji*, and translations inside a single cleanly structured file.
 
 ### ✨ What's Inside
@@ -120,13 +144,28 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **🎵 Word-by-word `TTML` sync:** Carefully timed lines and words aligned to follow vocals and phrasing.
 - **🛠️ Creation & refinement:** Tracks authored from scratch or polished over existing drafts to fix timing, lyric, or reading issues.
 - **🌐 Spanish translations:** Translations crafted to sound natural and stay true to each song's tone.
-- **🗂️ Clean structure:** Files organized by artist or series/franchise and album (such as *MALICE MIZER* —*La Meilleur Selection*, *Bara no Seidou*— and additional releases).
+- **🗂️ Clean structure:** Files organized by artist or series/franchise and album.
+
+<details>
+<summary><b>📚 View current repository catalog</b></summary>
+<br>
+
+- **Darling in the FranXX** — *Ending Theme Collection* & insert songs
+- **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
+- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks)
+- **Saga DAYS (School Days)** — Complete official vocal repertoire (21 tracks):
+  - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
+  - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ and "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA)*
+- **Coming soon:** more releases by *mothy*, full lyric packs for *Summer Days*, *Cross Days*, and *Island Days*, plus tracks from other franchises and groups.
+
+</details>
 
 ### 📖 How to Use
 
 1. Open the desired `.ttml` file in this repository and click **Download raw file** (or right-click `Raw` → *Save link as...*).
 2. **For local players:** Place the `.ttml` file in the same folder as your audio track (`.flac`, `.alac`, `.wav`, etc.) using the **exact same filename**.
 3. **For visualizers (such as BetterLyrics):** Set your local lyrics directory in the app's settings so your local `.ttml` files take priority over online sources.
+4. **Alternative versions / character covers:** If you have character-sung covers or mixes that share the exact same timing and lyrics as the main track (such as the Sekai and Kotonoha character covers in *School Days*), you can link or duplicate the main track's `.ttml` file directly.
 
 #### 🔎 Can't get the `.ttml` to show up?
 
@@ -160,75 +199,90 @@ ttml-archive-es/
 
 ### 🤝 Submitting Contributions
 
-If you create or improve `.ttml` files in Spanish and want to share them here, open an **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** stating the **artist**, **song**, **album** (plus the specific version/edition if applicable), and attach or paste the `.ttml` file encoded in **UTF-8**.
+If you create or improve `.ttml` files in Spanish and want to share them here, you can submit them in either of two ways:
+
+- **Via Issue (easiest):** Open an **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** stating the **artist**, **song**, **album** (plus the specific version/edition if applicable), and attach or paste the `.ttml` file encoded in **UTF-8**.
+- **Via Pull Request (if you use Git):** Fork the repository, add or update the files following the folder structure, and open a **Pull Request** targeting `main`.
 
 #### 📋 Rules & Quality Control
 
 Every submission is reviewed before being merged into the repository under these guidelines:
 
 - **⏱️ Accurate synchronization:** Clean word-by-word timing with no obvious drift, verified against a reliable audio source (`FLAC` / `CD` / official master).
+- **🎤 Vocal agent convention (`ttm:agent`):** Where applicable, separate vocals using `v1` for lead vocals, `v2` (or `v3` for trios) for secondary vocals, replies, echoes, or foreign-language hooks, and `v1000` for choruses or group parts.
 - **📝 Lyrics & *romaji*:** No major typos or fabricated readings.
 - **🌐 Natural translation:** Fluent, consistent Spanish—unedited machine translations will not be accepted.
 - **🔥 Zero censorship & artistic fidelity:** Unlike other repositories that censor or sanitize lyrics, **profanity, explicit, dark, or mature language is fully allowed** in translations whenever it is present in the original song. This policy stands for **freedom of expression** and **respecting the artist's original vision** *(nothing is censored, though gratuitous profanity not present in the original lyrics will not be accepted)*.
-- **🏷️ Credits & transparency:** If you built upon an existing `.ttml` or timing file from another author to refine or translate it, please mention it in the Issue so proper credit can be given.
+- **🏷️ Credits & transparency:** If you built upon an existing `.ttml` or timing file from another author to refine or translate it, please mention it in the Issue or PR so proper credit can be given.
 - **📄 Valid format:** Clean, well-formed `TTML`/XML encoded in `UTF-8`.
 
 > 🐛 **Found an error?** If you spot any timing drift, typo, or translation mistake, please open an **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** and let me know so I can fix it. After all, I'm only human and I can make mistakes too.
+
+> 🍎 **Tip for Apple Music users:** Using Apple Music and want to add tracks missing from its streaming catalog (such as *School Days* or *XX:me* in several regions)? You can import your own rips in **`ALAC`** or **`MP3`** format (as well as `AAC`, `WAV`, or `AIFF`—if your files are in `FLAC`, convert them to `ALAC` first to keep lossless quality) through the **Apple Music desktop app** (Windows or macOS). With an active subscription and **Sync Library** enabled in settings, Apple will upload those tracks to your cloud library at no extra cost so you can stream or download them across all your devices.
+>
+> Even though Apple Music does not natively load external `.ttml` files on its own, playing those cloud-uploaded tracks via Apple Music on **Windows (with BetterLyrics)** or **Android (with AirLyrics)** allows both visualizers to detect the track automatically and display the synced lyrics from this archive—just make sure your files' title, artist, and album tags match the `.ttml` metadata. **In fact, this is the exact setup I've been using myself for quite a while, and it works great.**
 
 ### ⚖️ Rights Notice
 
 This repository **does not host audio files** and does not claim ownership of the original songs, which belong to their respective composers, performers, and labels. Terms apply to the synchronization and translation work collected here.
 
 ---
+
 <a name="apps"></a>
 
 ## 📱 Apps compatibles / Compatible Apps
 
+> 💡 *Las aplicaciones y plugins listados a continuación permiten cargar archivos `.ttml` locales directamente desde tu dispositivo o servidor personal.* / *The apps and plugins listed below support loading local `.ttml` files directly from your device or personal server.*
+
 <details open>
-<summary><b>🇪🇸 Español — Ver apps compatibles (PC y Android)</b></summary>
+<summary><b>🇪🇸 Español — Ver apps compatibles con .ttml local (PC y Android)</b></summary>
 <br>
 
-#### 💻 PC (Windows / macOS / Web)
+#### 💻 PC (Windows / macOS)
 
-| App / Plugin | ✅ Pros | ⚠️ Contras | Repo |
+| App / Plugin | ✅ Pros | ⚠️ Contras | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recomendado)* | Soporte nativo para `.ttml` locales, traducciones y animaciones fluidas estilo Apple Music (WinUI3/Win2D). | Exclusivo de Windows; requiere apuntar manualmente tu carpeta local de letras. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
-| **Apple Music-like Lyrics (AMLL)** | Renderizado fidelísimo (palabra a palabra, duetos y coros); adaptable a múltiples clientes y plataformas. | Más enfocado a plugins/integraciones que a una app de "instalar y listo"; configuración algo más técnica. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
-| **Klyrics (`foo_klyrics`)** | Integración directa en **foobar2000** con `.ttml` locales, resaltado karaoke y líneas bilingües. | Solo sirve para usuarios de foobar2000; estética más clásica que los visualizadores modernos. | [GitHub](https://github.com/hehelp/klyrics) |
-| **Better Lyrics (Extension)** | Muy cómoda en navegador para YouTube Music con sincronización palabra a palabra y traducciones. | Limitada a YouTube Music en navegador; no está pensada para bibliotecas locales (`FLAC` / `CD`). | [GitHub](https://github.com/better-lyrics/better-lyrics) |
+| **BetterLyrics** *(Recomendado)* | • Soporte nativo para carpetas locales de `.ttml` con prioridad sobre fuentes online.<br>• Compatible por completo con el formato de este repositorio: palabra a palabra, traducción, *romaji* (`x-roman`) y separación de voces (`v1`, `v2`, `v1000`).<br>• Visualizador moderno en WinUI3/Win2D con animaciones fluidas estilo Apple Music, desenfoque dinámico y sincronización automática vía SMTC (funciona junto a Apple Music, Spotify, foobar2000, MusicBee, etc.). | • Exclusivo de Windows 10/11.<br>• No es un reproductor de audio independiente, sino un visualizador externo.<br>• Requiere configurar manualmente la ruta de tu carpeta local de letras y que los metadatos o nombres de archivo coincidan. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **Apple Music-like Lyrics (AMLL)** | • Motor de renderizado de referencia con físicas de resorte, brillo por sílaba y soporte completo para duetos (`v1`/`v2`), coros (`v1000`), *romaji* y traducciones desde `.ttml` locales.<br>• Muy personalizable en tipografías, shaders y efectos visuales. | • Funciona principalmente mediante plugins e integraciones (BetterNCM, Spicetify, clientes web/escritorio) en lugar de ser una app de «instalar y listo».<br>• Configuración más técnica orientada a usuarios avanzados.<br>• **Redundante en Windows:** Si usas Windows y buscas un visualizador listo para usar compatible con el estándar `.ttml` de AMLL, BetterLyrics ya cubre esa función sin necesidad de plugins (AMLL cobra más sentido en macOS/Linux o integraciones web). | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
+| **Salt Player for Windows (SPW)** | • Reproductor de audio local completo para Windows con interfaz inspirada en Apple Music.<br>• Lee `.ttml` locales con karaoke palabra por palabra, traducciones, *romaji*, modo letra flotante en el escritorio y motor de audio de alta resolución. | • Software propietario y de pago (disponible en Steam).<br>• Algunas etiquetas complejas de duetos (`ttm:agent`) pueden renderizarse con menos flexibilidad que en BetterLyrics o AMLL. | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
+| **Lyrics Studio (`MusicBee`)** | • Plugin dedicado para **MusicBee** que añade soporte moderno de `.ttml`, `.elrc` y `.lrc` palabra por palabra.<br>• Incluye perfiles visuales adaptativos, modo pantalla completa y renderizado fluido integrado dentro de la propia biblioteca de MusicBee. | • Exclusivo para usuarios de MusicBee en Windows.<br>• Requiere instalar y configurar el complemento de terceros manualmente. | [GitHub](https://github.com/lalo28/Lyrics-Studio-MusicBee) |
+| **Klyrics (`foo_klyrics`)** | • Integración nativa y ligera dentro de **foobar2000** leyendo archivos `.ttml` locales.<br>• Soporta resaltado karaoke palabra por palabra y visualización bilingüe con traducción. | • Exclusivo de foobar2000.<br>• Interfaz clásica y estática, sin las animaciones fluidas ni la separación visual completa de múltiples agentes vocales. | [GitHub](https://github.com/hehelp/klyrics) |
 
 #### 🤖 Android
 
-| App | ✅ Pros | ⚠️ Contras | Repo |
+| App | ✅ Pros | ⚠️ Contras | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **AirLyrics** | Ventana flotante (*overlay*) compatible con casi cualquier app de música; importa `.ttml` locales palabra a palabra, traducciones y ajuste de *offset*. | No es un reproductor independiente; requiere permisos de superposición y notificaciones (puede variar según la capa de Android). | [GitHub](https://github.com/AirLyrics/AirLyrics) |
-| **Gramophone** | Reproductor local ligero, diseño Material 3 muy cuidado y soporte nativo para `.ttml` palabra a palabra. | Solo reproduce archivos locales almacenados en el teléfono (no compatible con *streaming*). | [GitHub](https://github.com/FoedusProgramme/Gramophone) |
-| **Booming Music** | Reproductor offline Material 3 muy completo y personalizable, compatible con `.ttml` y traducciones. | Solo para música local; más centrado en gestionar la biblioteca que en efectos visuales avanzados. | [GitHub](https://github.com/mardous/BoomingMusic) |
-| **Lyricify (Android)** | Visor `.ttml` palabra a palabra que además incluye editor de etiquetas e incrustación en archivos. | Pensada más como herramienta de letras y tags que como reproductor principal de uso diario. | [GitHub](https://github.com/AmanRajAryan/Lyricify) |
+| **AirLyrics** *(Recomendado)* | • **Ideal para pantallas pequeñas:** Al ser el móvil mucho más reducido que el monitor de un ordenador, su ventana flotante (*overlay*) te permite seguir leyendo las letras sincronizadas mientras navegas por otras apps del teléfono sin tener que cambiar de pantalla.<br>• Compatible con casi cualquier reproductor o servicio de *streaming* (Apple Music, Spotify, YouTube Music, Poweramp, etc.).<br>• Importa `.ttml` locales palabra a palabra con traducción y ajuste fino de *offset* en milisegundos. | • **No soporta *romaji* (`x-roman`) ni etiquetas de voces (`v1`, `v2`, `v1000`)**, mostrando únicamente la letra principal y la traducción.<br>• No es un reproductor independiente y necesita permisos de superposición y acceso a notificaciones (pueden restringirse según la capa de Android). | [GitHub](https://github.com/AirLyrics/AirLyrics) |
+| **Symfonium** *(Soporte completo)* | • El lector de `.ttml` más completo de Android: soporta palabra a palabra, **Vocal ID (`v1`/`v2` con colores y lados distintos por cantante)**, **coros (`v1000`)**, ***romaji* (`x-roman`)** y **traducciones (`x-translation`)**.<br>• Funciona tanto con archivos locales del teléfono como con servidores (Navidrome, Plex, Jellyfin, SMB/WebDAV).<br>• Motor audiófilo con salida USB DAC Bit-Perfect, ecualizador paramétrico y temas personalizados. | • **No es compatible con servicios de *streaming* comercial** (Apple Music, Spotify, Tidal, YouTube Music, etc.); solo reproduce archivos locales o desde servidores personales y nube privada.<br>• Aplicación de pago (incluye prueba gratuita y luego requiere compra única).<br>• Si una canción tiene tanto un `.lrc` (o letra incrustada) como un `.ttml`, Symfonium suele priorizar el `.lrc` salvo que lo elimines o renombres.<br>• Puede ser estricto con ciertos espaciados o etiquetas XML no estándar. | [Web](https://www.symfonium.app/) |
+| **Booming Music** | • Reproductor local gratuito y de código abierto con diseño Material 3 muy cuidado.<br>• Lee `.ttml` locales con sincronización palabra a palabra y traducciones bilingües, además de incluir ecualizador de 15 bandas y editor de etiquetas. | • Solo reproduce archivos almacenados localmente en el dispositivo (sin *streaming* ni servidores en red).<br>• La diferenciación visual de agentes vocales (`v1`/`v2`) es más básica que en Symfonium. | [GitHub](https://github.com/mardous/BoomingMusic) |
+| **Salt Player (椒盐音乐)** | • Muy popular por su interfaz pulida estilo Apple Music y animaciones fluidas.<br>• Soporta `.ttml` locales con karaoke palabra por palabra, traducciones, *romaji* y salida de audio de alta resolución. | • Solo para reproducción local.<br>• La versión gratuita limita opciones de personalización visual y de audio (requiere versión Pro).<br>• Algunas alineaciones de duetos (`ttm:agent`) tipo Apple Music presentan pequeños fallos visuales. | [GitHub](https://github.com/Moriafly/SaltPlayerSource) |
+| **Gramophone** | • Reproductor local gratuito, ligero y de código abierto en Material 3.<br>• Soporte nativo para `.ttml`, `.lrc` y `.srt` con sincronización karaoke por palabra/sílaba y soporte completo de ReplayGain 2.0. | • Solo archivos locales del dispositivo.<br>• Analizador XML muy estricto que puede rechazar `.ttml` con etiquetas personalizadas y no distingue visualmente entre voces (`v1`/`v2`). | [GitHub](https://github.com/FoedusProgramme/Gramophone) |
 
 </details>
 
 <details open>
-<summary><b>🇬🇧 English — View compatible apps (PC & Android)</b></summary>
+<summary><b>🇬🇧 English — View compatible apps with local .ttml support (PC & Android)</b></summary>
 <br>
 
-#### 💻 PC (Windows / macOS / Web)
+#### 💻 PC (Windows / macOS)
 
-| App / Plugin | ✅ Pros | ⚠️ Cons | Repo |
+| App / Plugin | ✅ Pros | ⚠️ Cons | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recommended)* | Native support for local `.ttml` files, translations, and smooth Apple Music-style animations (WinUI3/Win2D). | Windows-only; requires manually pointing the app to your local lyrics folder. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
-| **Apple Music-like Lyrics (AMLL)** | Highly accurate rendering (word-by-word, duets, and background vocals); adaptable to multiple clients and platforms. | More geared toward plugins/integrations than a plug-and-play app; slightly more technical setup. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
-| **Klyrics (`foo_klyrics`)** | Direct integration with **foobar2000** supporting local `.ttml`, karaoke highlighting, and bilingual lines. | Only for foobar2000 users; more traditional look compared to modern visualizers. | [GitHub](https://github.com/hehelp/klyrics) |
-| **Better Lyrics (Extension)** | Very convenient browser extension for YouTube Music with word-by-word sync and translations. | Limited to YouTube Music on web browsers; not meant for local libraries (`FLAC` / `CD`). | [GitHub](https://github.com/better-lyrics/better-lyrics) |
+| **BetterLyrics** *(Recommended)* | • Native support for local `.ttml` folders overriding online sources.<br>• Fully compatible with this archive's format: word-by-word sync, translations, *romaji* (`x-roman`), and vocal agent separation (`v1`, `v2`, `v1000`).<br>• Modern WinUI3/Win2D visualizer with smooth Apple Music-style animations, dynamic blur, and automatic SMTC sync (works alongside Apple Music, Spotify, foobar2000, MusicBee, etc.). | • Exclusive to Windows 10/11.<br>• Acts as an external lyric visualizer rather than a standalone audio player.<br>• Requires manually pointing to your local lyrics directory and matching track metadata or filenames. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **Apple Music-like Lyrics (AMLL)** | • Reference-grade rendering engine with spring physics, syllable glow, and full support for duets (`v1`/`v2`), backing vocals (`v1000`), *romaji*, and translations from local `.ttml` files.<br>• Deeply customizable fonts, shaders, and visual effects. | • Distributed mainly as plugins and integrations (BetterNCM, Spicetify, web/desktop wrappers) rather than a plug-and-play app.<br>• More technical setup aimed at power users.<br>• **Redundant on Windows:** If you're on Windows looking for a plug-and-play visualizer supporting AMLL's `.ttml` standard, BetterLyrics already covers this without plugins (AMLL makes more sense on macOS/Linux or web integrations). | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
+| **Salt Player for Windows (SPW)** | • Full-featured local audio player for Windows with an Apple Music-inspired interface.<br>• Reads local `.ttml` files with word-by-word karaoke, translations, *romaji*, desktop floating lyrics, and a hi-res audio engine. | • Proprietary paid software (available on Steam).<br>• Complex multi-agent (`ttm:agent`) duet layouts can be less flexible than in BetterLyrics or AMLL. | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
+| **Lyrics Studio (`MusicBee`)** | • Dedicated plugin for **MusicBee** adding modern word-level `.ttml`, `.elrc`, and `.lrc` support.<br>• Includes adaptive visual profiles, fullscreen output, and smooth karaoke rendering directly inside MusicBee. | • Exclusive to MusicBee on Windows.<br>• Requires manual third-party plugin installation and setup. | [GitHub](https://github.com/lalo28/Lyrics-Studio-MusicBee) |
+| **Klyrics (`foo_klyrics`)** | • Lightweight native integration inside **foobar2000** reading local `.ttml` files.<br>• Supports word-by-word karaoke highlighting and bilingual translation lines. | • Exclusive to foobar2000.<br>• Classic static UI without modern fluid physics or full multi-agent vocal alignment. | [GitHub](https://github.com/hehelp/klyrics) |
 
 #### 🤖 Android
 
-| App | ✅ Pros | ⚠️ Cons | Repo |
+| App | ✅ Pros | ⚠️ Cons | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **AirLyrics** | Floating overlay compatible with almost any music app; imports local `.ttml` with word-by-word sync, translations, and offset adjustment. | Not a standalone music player; requires overlay and notification permissions (behavior can vary by Android skin). | [GitHub](https://github.com/AirLyrics/AirLyrics) |
-| **Gramophone** | Lightweight local player with clean Material 3 design and native word-by-word `.ttml` support. | Local files stored on the device only (no streaming support). | [GitHub](https://github.com/FoedusProgramme/Gramophone) |
-| **Booming Music** | Feature-rich, customizable offline Material 3 player with `.ttml` and translation support. | Local music only; more focused on library management than advanced lyric visuals. | [GitHub](https://github.com/mardous/BoomingMusic) |
-| **Lyricify (Android)** | Word-by-word `.ttml` viewer that also includes a tag editor and lyric embedding tools. | Designed more as a lyrics/tagging utility than a daily-driver music player. | [GitHub](https://github.com/AmanRajAryan/Lyricify) |
+| **AirLyrics** *(Recommended)* | • **Ideal for small screens:** Since a smartphone display is much smaller than a PC monitor, its floating lyric overlay lets you keep reading synced lyrics while browsing or using other apps on your phone without switching windows.<br>• Compatible with almost any music or streaming app (Apple Music, Spotify, YouTube Music, Poweramp, etc.).<br>• Imports local `.ttml` files with word-by-word sync, translations, and millisecond offset adjustment. | • **Does not support *romaji* (`x-roman`) or multi-vocal agent tags (`v1`, `v2`, `v1000`)**, rendering only the main lyrics and translation.<br>• Not a standalone player and requires overlay + notification access permissions (which some Android skins restrict). | [GitHub](https://github.com/AirLyrics/AirLyrics) |
+| **Symfonium** *(Full Support)* | • The most complete `.ttml` parser on Android: supports word-by-word sync, **Vocal ID (`v1`/`v2` with distinct colors and side alignment per singer)**, **backing vocals (`v1000`)**, ***romaji* (`x-roman`)**, and **translations (`x-translation`)**.<br>• Works with both local device storage and media servers (Navidrome, Plex, Jellyfin, SMB/WebDAV).<br>• Audiophile-grade engine with Bit-Perfect USB DAC output, parametric EQ, and custom themes. | • **Not compatible with commercial streaming services** (Apple Music, Spotify, Tidal, YouTube Music, etc.); only plays local files or personal/cloud servers.<br>• Paid app (includes a free trial, then requires a one-time purchase).<br>• When both an `.lrc` (or embedded LRC) and a `.ttml` file exist for the same track, Symfonium generally prioritizes `.lrc` unless removed or renamed.<br>• Can be strict with certain spacing or non-standard XML tags. | [Web](https://www.symfonium.app/) |
+| **Booming Music** | • Free, open-source local player with a clean Material 3 design.<br>• Reads local `.ttml` files with word-by-word karaoke sync and bilingual translations, plus a built-in 15-band EQ and tag editor. | • Local device files only (no streaming or network media servers).<br>• Multi-agent (`v1`/`v2`) visual differentiation is simpler than Symfonium's. | [GitHub](https://github.com/mardous/BoomingMusic) |
+| **Salt Player (椒盐音乐)** | • Very popular for its polished Apple Music-style UI and fluid animations.<br>• Supports local `.ttml` karaoke word-by-word sync, translations, *romaji*, and hi-res audio output. | • Local playback only.<br>• Free tier restricts visual and audio customization (requires Pro upgrade).<br>• Certain Apple Music-style `ttm:agent` duet layouts can show minor alignment quirks. | [GitHub](https://github.com/Moriafly/SaltPlayerSource) |
+| **Gramophone** | • Free, lightweight, open-source Material 3 local player.<br>• Native support for `.ttml`, `.lrc`, and `.srt` with word/syllable karaoke sync and full ReplayGain 2.0 support. | • Local device storage only.<br>• Strict XML parser that may reject non-standard `.ttml` tags and lacks visual multi-agent (`v1`/`v2`) separation. | [GitHub](https://github.com/FoedusProgramme/Gramophone) |
 
 </details>
 
