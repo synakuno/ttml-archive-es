@@ -48,6 +48,7 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **GIRLS und PANZER** — «Katyusha» (versión de Katyusha y Nonna)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
 - **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas) y «Akuno Musume (Jazz Waltz Ver.)»
+- **Orange Lounge** — «LOVE IS ORANGE» (versión original de *beatmania IIDX* y versión larga de *marble*)
 - **Saga DAYS (School Days)** — Repertorio vocal de la saga (32 pistas):
   - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
   - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ y «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan)*
@@ -162,6 +163,7 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **GIRLS und PANZER** — "Katyusha" (Katyusha & Nonna version)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
 - **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks) and "Akuno Musume (Jazz Waltz Ver.)"
+- **Orange Lounge** — "LOVE IS ORANGE" (original *beatmania IIDX* version and long version from *marble*)
 - **Saga DAYS (School Days)** — Vocal repertoire of the saga (32 tracks):
   - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
   - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ and "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA)*
