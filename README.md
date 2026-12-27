@@ -45,8 +45,9 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **Bludgeoning Angel Dokuro-chan** — «Bokusatsu Tenshi Dokuro-chan» y «SURVIVE» (versión original y *Re-Mix Ver.*), de Chiba Saeko
 - **Call of the Night (Yofukashi no Uta)** — Temas de *Creepy Nuts* (5 pistas)
 - **Darling in the FranXX** — *Ending Theme Collection* e *insert songs*
+- **GIRLS und PANZER** — «Katyusha» (versión de Katyusha y Nonna)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
-- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas)
+- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas) y «Akuno Musume (Jazz Waltz Ver.)»
 - **Saga DAYS (School Days)** — Repertorio vocal de la saga (32 pistas):
   - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
   - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ y «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan)*
@@ -158,8 +159,9 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **Bludgeoning Angel Dokuro-chan** — "Bokusatsu Tenshi Dokuro-chan" and "SURVIVE" (original and *Re-Mix Ver.*) by Chiba Saeko
 - **Call of the Night (Yofukashi no Uta)** — Songs by *Creepy Nuts* (5 tracks)
 - **Darling in the FranXX** — *Ending Theme Collection* & insert songs
+- **GIRLS und PANZER** — "Katyusha" (Katyusha & Nonna version)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
-- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks)
+- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks) and "Akuno Musume (Jazz Waltz Ver.)"
 - **Saga DAYS (School Days)** — Vocal repertoire of the saga (32 tracks):
   - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
   - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ and "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA)*
