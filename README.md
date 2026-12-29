@@ -47,7 +47,7 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **Darling in the FranXX** — *Ending Theme Collection* e *insert songs*
 - **GIRLS und PANZER** — «Katyusha» (versión de Katyusha y Nonna)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
-- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas) y «Akuno Musume (Jazz Waltz Ver.)»
+- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas), «Akuno Musume (Jazz Waltz Ver.)» y «Servant Of Evil» (versión en castellano de Miree)
 - **Orange Lounge** — «LOVE IS ORANGE» (versión original de *beatmania IIDX* y versión larga de *marble*)
 - **Saga DAYS (School Days)** — Repertorio vocal de la saga (34 pistas):
   - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
@@ -162,7 +162,7 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **Darling in the FranXX** — *Ending Theme Collection* & insert songs
 - **GIRLS und PANZER** — "Katyusha" (Katyusha & Nonna version)
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
-- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks) and "Akuno Musume (Jazz Waltz Ver.)"
+- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks), "Akuno Musume (Jazz Waltz Ver.)", and "Servant Of Evil" (Miree's Spanish version)
 - **Orange Lounge** — "LOVE IS ORANGE" (original *beatmania IIDX* version and long version from *marble*)
 - **Saga DAYS (School Days)** — Vocal repertoire of the saga (34 tracks):
   - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
