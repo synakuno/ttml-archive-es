@@ -49,9 +49,9 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
 - **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas) y «Akuno Musume (Jazz Waltz Ver.)»
 - **Orange Lounge** — «LOVE IS ORANGE» (versión original de *beatmania IIDX* y versión larga de *marble*)
-- **Saga DAYS (School Days)** — Repertorio vocal de la saga (32 pistas):
+- **Saga DAYS (School Days)** — Repertorio vocal de la saga (34 pistas):
   - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
-  - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ y «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan)*
+  - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ, «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan, «Todokanu Omoi» de Sekai Days y «Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~» de Kotonohasama Days)*
   - *Summer Days OST* (4 pistas vocales)
   - *Cross Days OST* (6 pistas vocales)
   - *Island Days OST* («Pradise ~Past Plus Parallel~», opening del juego de Nintendo 3DS)
@@ -164,9 +164,9 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
 - **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks) and "Akuno Musume (Jazz Waltz Ver.)"
 - **Orange Lounge** — "LOVE IS ORANGE" (original *beatmania IIDX* version and long version from *marble*)
-- **Saga DAYS (School Days)** — Vocal repertoire of the saga (32 tracks):
+- **Saga DAYS (School Days)** — Vocal repertoire of the saga (34 tracks):
   - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
-  - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ and "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA)*
+  - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ, "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA, "Todokanu Omoi" from Sekai Days, and "Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~" from Kotonohasama Days)*
   - *Summer Days OST* (4 vocal tracks)
   - *Cross Days OST* (6 vocal tracks)
   - *Island Days OST* ("Pradise ~Past Plus Parallel~", opening theme of the Nintendo 3DS game)
