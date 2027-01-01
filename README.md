@@ -65,7 +65,9 @@ Para Android, encima de cualquier app
 </tr>
 </table>
 
-En los dos viene activado en español; en otros idiomas se enciende en sus ajustes. Si en Windows quieres ver la letra en una isla flotante, añade **[Lyric Island](https://github.com/synakuno/lyric-island)**.
+En los dos viene activado en español; en otros idiomas se enciende en sus ajustes.
+
+> 🏝️ **Para aprovecharlo todo en Windows,** añade también **[Lyric Island](https://github.com/synakuno/lyric-island)**. Lyric Harbor busca la letra y la isla la muestra con todo lo que llevan estos archivos: dúos con el color y el nombre de cada cantante, la segunda voz debajo y el romaji por sílabas.
 
 <a name="catalogo"></a>
 
@@ -284,7 +286,9 @@ For Android, above any app
 </tr>
 </table>
 
-In both, it is on by default in Spanish; in other languages you turn it on in their settings. To see the lyrics in a floating island on Windows, add **[Lyric Island](https://github.com/synakuno/lyric-island)**.
+In both, it is on by default in Spanish; in other languages you turn it on in their settings.
+
+> 🏝️ **To get the most out of it on Windows,** add **[Lyric Island](https://github.com/synakuno/lyric-island)** too. Lyric Harbor finds the lyrics and the island shows everything these files carry: duets with the color and name of each singer, the second voice below, and romaji by syllables.
 
 <a name="catalog"></a>
 
@@ -463,22 +467,23 @@ This repository **does not host audio files** and does not claim ownership of th
 Los archivos llevan la traducción (`x-translation`), el *romaji* (`x-roman`) y las voces (`ttm:agent`) dentro de cada línea, y no todas las apps leen las tres cosas. Lista revisada en diciembre de 2026 a partir del código o la documentación de cada app; Lyric Harbor, añadido en enero de 2027.  
 *Files carry the translation, romaji, and vocals inside each line, and not every app reads all three. List reviewed in December 2026 from each app's code or documentation; Lyric Harbor added in January 2027.*
 
-| App | Sistema / System | Automático / Automatic | Palabra a palabra / Word by word | Traducción / Translation | Romaji | Voces / Vocals |
-| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
-| **[AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)** ⭐ | Android | ✅ | ✅ | ✅ | ✅ | ✅ |
-| **[BetterLyrics](https://github.com/jayfunc/BetterLyrics)** + **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** ⭐ | Windows | ✅ | ✅ | ✅ | ✅ | ✅ |
-| BetterLyrics | Windows | ❌ | ✅ | ✅ | ✅ | ✅ |
-| yourLyrics | Windows · macOS · Linux · Android | ❌ | ✅ | ✅ | ✅ | 🟡 |
-| AMLL | Windows · macOS · Linux | ❌ | ✅ | ✅ | ✅ | ✅ |
-| Klyrics | foobar2000 | ❌ | ✅ | ✅ | ✅ | – |
-| Salt Player for Windows | Windows · Linux | ❌ | 🟡 | 🟡 | – | 🟡 |
-| AirLyrics | Android | ❌ | ✅ | ✅ | ❌ | ❌ |
-| Symfonium | Android | ❌ | ✅ | ✅ | ❌ | ✅ |
-| Booming Music | Android | ❌ | ✅ | 🟡 | ❌ | ✅ |
-| Salt Player | Android | ❌ | ✅ | ✅ | ✅ | 🟡 |
-| Gramophone | Android | ❌ | ✅ | 🟡 | 🟡 | ✅ |
+| App | Sistema / System | Automático / Automatic | Palabra a palabra / Word by word | Traducción / Translation | Romaji | Voces / Vocals | Color y nombre / Color & name |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **[AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)** ⭐ | Android | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **[BetterLyrics](https://github.com/jayfunc/BetterLyrics)** + **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** + **[Lyric Island](https://github.com/synakuno/lyric-island)** ⭐ | Windows | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **[BetterLyrics](https://github.com/jayfunc/BetterLyrics)** + **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** | Windows | ✅ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| BetterLyrics | Windows | ❌ | ✅ | ✅ | ✅ | ✅ | ❌ |
+| yourLyrics | Windows · macOS · Linux · Android | ❌ | ✅ | ✅ | ✅ | 🟡 | – |
+| AMLL | Windows · macOS · Linux | ❌ | ✅ | ✅ | ✅ | ✅ | – |
+| Klyrics | foobar2000 | ❌ | ✅ | ✅ | ✅ | – | – |
+| Salt Player for Windows | Windows · Linux | ❌ | 🟡 | 🟡 | – | 🟡 | – |
+| AirLyrics | Android | ❌ | ✅ | ✅ | ❌ | ❌ | ❌ |
+| Symfonium | Android | ❌ | ✅ | ✅ | ❌ | ✅ | 🟡 |
+| Booming Music | Android | ❌ | ✅ | 🟡 | ❌ | ✅ | – |
+| Salt Player | Android | ❌ | ✅ | ✅ | ✅ | 🟡 | – |
+| Gramophone | Android | ❌ | ✅ | 🟡 | 🟡 | ✅ | – |
 
-<sub>⭐ Recomendado / Recommended · ✅ Sí / Yes · 🟡 Con matices, explicados abajo / Partly, see below · ❌ No · – Sin confirmar / Not confirmed<br />**Automático:** carga este repositorio por su cuenta. Las demás abren los `.ttml` que descargues. / **Automatic:** it loads this repository on its own. The rest open the `.ttml` files you download.</sub>
+<sub>⭐ Recomendado / Recommended · ✅ Sí / Yes · 🟡 Con matices, explicados abajo / Partly, see below · ❌ No · – Sin confirmar / Not confirmed<br />**Automático:** carga este repositorio por su cuenta. Las demás abren los `.ttml` que descargues. **Color y nombre:** cada cantante tiene los suyos en los dúos. / **Automatic:** it loads this repository on its own. The rest open the `.ttml` files you download. **Color & name:** each singer has their own in duets.</sub>
 
 ### 🇪🇸 En detalle
 
@@ -488,7 +493,7 @@ Los archivos llevan la traducción (`x-translation`), el *romaji* (`x-roman`) y 
 
 | App / Plugin | ✅ Pros | ⚠️ Contras | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recomendado)* | • Soporte nativo para carpetas locales de `.ttml` con prioridad sobre fuentes online.<br>• Compatible por completo con el formato de este repositorio: palabra a palabra, traducción, *romaji* (`x-roman`) y separación de voces (`v1`, `v2`, `v1000`).<br>• Visualizador moderno en WinUI3/Win2D con animaciones fluidas estilo Apple Music, desenfoque dinámico y sincronización automática vía SMTC (funciona junto a Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• Con mi plugin **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** se vincula automáticamente con este repositorio: no hay que descargar ni configurar nada.<br>• Con mi plugin **[Lyric Island](https://github.com/synakuno/lyric-island)**, la letra también se ve en una isla flotante sobre el escritorio. | • Exclusivo de Windows 10/11.<br>• No es un reproductor de audio independiente, sino un visualizador externo.<br>• Sin Lyric Harbor, hay que configurar a mano la ruta de tu carpeta local de letras. Los metadatos o nombres de archivo tienen que coincidir. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **BetterLyrics** *(Recomendado)* | • Soporte nativo para carpetas locales de `.ttml` con prioridad sobre fuentes online.<br>• Compatible por completo con el formato de este repositorio: palabra a palabra, traducción, *romaji* (`x-roman`) y separación de voces (`v1`, `v2`, `v1000`).<br>• Visualizador moderno en WinUI3/Win2D con animaciones fluidas estilo Apple Music, desenfoque dinámico y sincronización automática vía SMTC (funciona junto a Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• Con mi plugin **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** se vincula automáticamente con este repositorio: no hay que descargar ni configurar nada.<br>• Con mi plugin **[Lyric Island](https://github.com/synakuno/lyric-island)**, la letra también se ve en una isla flotante sobre el escritorio, con cada cantante en su lado, con su color y su nombre, y la segunda voz debajo, en más pequeño. | • Exclusivo de Windows 10/11.<br>• No es un reproductor de audio independiente, sino un visualizador externo.<br>• Sin Lyric Harbor, hay que configurar a mano la ruta de tu carpeta local de letras. Los metadatos o nombres de archivo tienen que coincidir. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
 | **yourLyrics** | • **La opción más directa en macOS y Linux**, y también funciona en Windows. Gratuito y de código abierto.<br>• Muestra la letra de lo que suena en Spotify, Apple Music, el navegador u otro reproductor.<br>• Lee la traducción, el *romaji* y las voces (`v1`/`v2`) de los `.ttml` de este repositorio, palabra por palabra. | • El `.ttml` se añade canción por canción; la app lo recuerda.<br>• Trata los coros (`v1000`) como otra voz, sin centrarlos.<br>• En Linux necesita Qt 6.8 o posterior. | [GitHub](https://github.com/nurislamaibekuly/yourLyrics) |
 | **Apple Music-like Lyrics (AMLL)** | • Motor de letras de referencia: lee por completo el formato de este repositorio, con duetos (`v1`/`v2`), coros (`v1000`), *romaji* y traducción.<br>• Lo usan plugins para otros reproductores (BetterNCM, Spicetify) y [AMLL Player](https://github.com/amll-dev/amll-player), una app de escritorio que abre audio y letras locales. | • Es un motor, no una app de «instalar y listo».<br>• AMLL Player aún no tiene versión estable: solo hay compilaciones de desarrollo.<br>• En Windows, BetterLyrics cubre lo mismo sin configuración técnica. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
 | **Salt Player for Windows (SPW)** | • Reproductor de audio local completo para Windows y Linux, con interfaz inspirada en Apple Music y letra flotante en el escritorio.<br>• Con el mod gratuito [SPW Duet Lyrics](https://github.com/Kifranei/spw-duet-lyrics) lee `.ttml` locales palabra por palabra, con traducción y voces a cada lado (`v1`/`v2`). | • Software propietario y de pago.<br>• **Sin ese mod no lee archivos `.ttml` externos.** | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
@@ -520,7 +525,7 @@ Los archivos llevan la traducción (`x-translation`), el *romaji* (`x-roman`) y 
 
 | App / Plugin | ✅ Pros | ⚠️ Cons | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recommended)* | • Native support for local `.ttml` folders overriding online sources.<br>• Fully compatible with this archive's format: word-by-word sync, translations, *romaji* (`x-roman`), and vocal agent separation (`v1`, `v2`, `v1000`).<br>• Modern WinUI3/Win2D visualizer with smooth Apple Music-style animations, dynamic blur, and automatic SMTC sync (works alongside Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• With my **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** plugin, it is automatically linked to this repository: there is nothing to download or set up.<br>• With my **[Lyric Island](https://github.com/synakuno/lyric-island)** plugin, lyrics also appear in a floating island on your desktop. | • Exclusive to Windows 10/11.<br>• Acts as an external lyric visualizer rather than a standalone audio player.<br>• Without Lyric Harbor, you have to point it to your local lyrics directory by hand. Track metadata or filenames have to match. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **BetterLyrics** *(Recommended)* | • Native support for local `.ttml` folders overriding online sources.<br>• Fully compatible with this archive's format: word-by-word sync, translations, *romaji* (`x-roman`), and vocal agent separation (`v1`, `v2`, `v1000`).<br>• Modern WinUI3/Win2D visualizer with smooth Apple Music-style animations, dynamic blur, and automatic SMTC sync (works alongside Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• With my **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** plugin, it is automatically linked to this repository: there is nothing to download or set up.<br>• With my **[Lyric Island](https://github.com/synakuno/lyric-island)** plugin, lyrics also appear in a floating island on your desktop, with each singer on their own side, with their color and name, and the second voice below in a smaller size. | • Exclusive to Windows 10/11.<br>• Acts as an external lyric visualizer rather than a standalone audio player.<br>• Without Lyric Harbor, you have to point it to your local lyrics directory by hand. Track metadata or filenames have to match. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
 | **yourLyrics** | • **The most direct option on macOS and Linux**, and it also works on Windows. Free and open source.<br>• Shows lyrics for whatever is playing in Spotify, Apple Music, the browser, or another player.<br>• Reads the translation, *romaji*, and vocals (`v1`/`v2`) in this archive's `.ttml` files, word by word. | • `.ttml` files are added song by song; the app remembers them.<br>• Treats choruses (`v1000`) as another voice instead of centering them.<br>• On Linux it needs Qt 6.8 or later. | [GitHub](https://github.com/nurislamaibekuly/yourLyrics) |
 | **Apple Music-like Lyrics (AMLL)** | • Reference lyrics engine: it fully reads this archive's format, with duets (`v1`/`v2`), choruses (`v1000`), *romaji*, and translations.<br>• Used by plugins for other players (BetterNCM, Spicetify) and by [AMLL Player](https://github.com/amll-dev/amll-player), a desktop app that opens local audio and lyrics. | • It is an engine, not a plug-and-play app.<br>• AMLL Player has no stable release yet, only development builds.<br>• On Windows, BetterLyrics covers the same ground without a technical setup. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
 | **Salt Player for Windows (SPW)** | • Full-featured local audio player for Windows and Linux, with an Apple Music-inspired interface and floating desktop lyrics.<br>• With the free [SPW Duet Lyrics](https://github.com/Kifranei/spw-duet-lyrics) mod, it reads local `.ttml` files word by word, with translation and vocals on each side (`v1`/`v2`). | • Proprietary paid software.<br>• **Without that mod, it does not read external `.ttml` files.** | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
