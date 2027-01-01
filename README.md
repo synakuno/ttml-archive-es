@@ -1,16 +1,19 @@
 <div align="center">
 
-# ✦ `ttml-archive-es`
+<img src="https://raw.githubusercontent.com/synakuno/ttml-archive-es/imagenes/banner.png" width="900" alt="ttml-archive-es. Letras palabra a palabra, traducidas al castellano. Word-by-word lyrics, translated into Spanish." />
 
-**Word-by-word TTML lyrics with Spanish translations, lossless-checked timing & strict quality control.**  
-*Letras sincronizadas palabra a palabra en TTML con traducción al castellano, revisadas frente a fuentes sin pérdida y filtro de calidad.*
+**Letras sincronizadas palabra a palabra en TTML, con traducción al castellano y revisadas frente a audio sin pérdida.**  
+*Word-by-word TTML lyrics with Spanish translations, checked against lossless audio.*
 
-![Format](https://img.shields.io/badge/Format-TTML%20(Word--by--Word)-7c3aed?style=flat-square)
-![Language](https://img.shields.io/badge/Translation-Castilian%20Spanish-2ea44f?style=flat-square)
-![Timing](https://img.shields.io/badge/Timing-Lossless--Checked-0969da?style=flat-square)
-![Quality](https://img.shields.io/badge/QA-Strict%20Control-orange?style=flat-square)
+![Formato](https://img.shields.io/badge/Formato-TTML%20palabra%20a%20palabra-7c3aed?style=flat-square)
+![Traducción](https://img.shields.io/badge/Traducci%C3%B3n-Castellano-e0608f?style=flat-square)
+![Tiempos](https://img.shields.io/badge/Tiempos-Audio%20sin%20p%C3%A9rdida-0969da?style=flat-square)
+![Censura](https://img.shields.io/badge/Censura-Ninguna-orange?style=flat-square)
+[![Última actualización](https://img.shields.io/github/last-commit/synakuno/ttml-archive-es?style=flat-square&label=Actualizado&color=2ea44f)](https://github.com/synakuno/ttml-archive-es/commits/main)
 
-[🇪🇸 Español](#espanol) · [🇬🇧 English](#english) · [📱 Apps compatibles](#apps) · [🤝 Contribuir](#contribuir)
+[🇪🇸 Español](#espanol) · [🇬🇧 English](#english) · [📚 Catálogo](#catalogo) · [📱 Apps compatibles](#apps) · [🤝 Contribuir](#contribuir)
+
+<sub>La canción, la letra y la portada de las imágenes son ficticias. · The song, lyrics, and cover art in the pictures are fictional.</sub>
 
 </div>
 
@@ -21,9 +24,116 @@
 
 Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** (pensadas principalmente para **BetterLyrics**), con **traducción al castellano**, creadas desde cero o refinadas sobre bases existentes frente a audio sin pérdida (`FLAC` / `CD`) y abierta a contribuciones de la comunidad hispanohablante.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/synakuno/ttml-archive-es/imagenes/linea-es.png" width="760" alt="Una línea de ejemplo con romaji, cada palabra a su tiempo, traducción al castellano y una segunda voz debajo" />
+
+</div>
+
 > 💡 **¿No buscas traducción al castellano?** Aunque el español es parte central del archivo, cualquiera puede aprovechar la sincronización palabra a palabra y las mejoras internas del `.ttml` simplemente desactivando la traducción en su reproductor.
 
-### ❓ ¿Qué es un archivo `.ttml`?
+**Contenido:** [Usarlo sin descargar nada](#automatico) · [Catálogo](#catalogo) · [Qué hay aquí](#que-hay) · [Cómo usar los archivos](#uso) · [Carpetas](#carpetas) · [Contribuir](#contribuir) · [Apple Music](#apple) · [Apps compatibles](#apps) · [Aviso legal](#legal)
+
+<a name="automatico"></a>
+
+### ⚡ Usarlo sin descargar nada
+
+Dos de mis proyectos traen este archivo incorporado. Muestran sus letras **antes que cualquier otra fuente**, las actualizan solos cuando publico una nueva o una corrección y, una vez descargadas, funcionan sin conexión.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/synakuno/lyric-harbor"><img src="https://raw.githubusercontent.com/synakuno/lyric-harbor/main/docs/logo.png" width="84" alt="Lyric Harbor" /></a>
+
+**💻 [Lyric Harbor](https://github.com/synakuno/lyric-harbor)**<br />
+Para Windows, como plugin de BetterLyrics
+
+[⬇️ Descargar](https://github.com/synakuno/lyric-harbor/releases/latest)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/synakuno/AirLyrics-Plus"><img src="https://raw.githubusercontent.com/synakuno/AirLyrics-Plus/main/docs/plus/logo.png" width="84" alt="AirLyrics+" /></a>
+
+**📱 [AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)**<br />
+Para Android, encima de cualquier app
+
+[⬇️ Descargar](https://github.com/synakuno/AirLyrics-Plus/releases/latest)
+
+</td>
+</tr>
+</table>
+
+En los dos viene activado en español; en otros idiomas se enciende en sus ajustes. Si en Windows quieres ver la letra en una isla flotante, añade **[Lyric Island](https://github.com/synakuno/lyric-island)**.
+
+<a name="catalogo"></a>
+
+### 📚 Catálogo
+
+| Artista o serie | Letras | Qué incluye |
+| :--- | :---: | :--- |
+| **[Bludgeoning Angel Dokuro-chan](https://github.com/synakuno/ttml-archive-es/tree/main/Bludgeoning%20Angel%20Dokuro-Chan)** | 3 | «Bokusatsu Tenshi Dokuro-chan» y «SURVIVE» (versión original y *Re-Mix Ver.*), de Chiba Saeko |
+| **[Call of the Night<br>(Yofukashi no Uta)](https://github.com/synakuno/ttml-archive-es/tree/main/Call%20of%20the%20Night)** | 5 | Temas de *Creepy Nuts* |
+| **[Darling in the FranXX](https://github.com/synakuno/ttml-archive-es/tree/main/Darling%20in%20the%20FranXX)** | 13 | *Ending Theme Collection* e *insert songs* |
+| **[GIRLS und PANZER](https://github.com/synakuno/ttml-archive-es/tree/main/GIRLS%20und%20PANZER)** | 1 | «Katyusha» (versión de Katyusha y Nonna) |
+| **[MALICE MIZER](https://github.com/synakuno/ttml-archive-es/tree/main/MALICE%20MIZER)** | 19 | *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos |
+| **[mothy (Akuno-P)](https://github.com/synakuno/ttml-archive-es/tree/main/mothy)** | 13 | *Evils Theater* (álbum completo, 11 pistas), «Akuno Musume (Jazz Waltz Ver.)» y «Servant Of Evil» (versión en castellano de Miree) |
+| **[Orange Lounge](https://github.com/synakuno/ttml-archive-es/tree/main/Orange%20Lounge)** | 2 | «LOVE IS ORANGE» (versión original de *beatmania IIDX* y versión larga de *marble*) |
+| **[Saga DAYS<br>(School Days)](https://github.com/synakuno/ttml-archive-es/tree/main/Saga%20DAYS%20%28School%20Days%29)** | 34 | Repertorio vocal de la saga: *School Days*, *Summer Days*, *Cross Days*, *Island Days* y más |
+
+<details>
+<summary><b>Ver en detalle la Saga DAYS</b></summary>
+<br>
+
+- *School Days OP*, *School Days ED+* y *School Days Vocal Album*
+- *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ, «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan, «Todokanu Omoi» de Sekai Days y «Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~» de Kotonohasama Days)*
+- *Summer Days OST* (4 pistas vocales)
+- *Cross Days OST* (6 pistas vocales)
+- *Island Days OST* («Pradise ~Past Plus Parallel~», opening del juego de Nintendo 3DS)
+
+</details>
+
+> 🔜 **Próximamente:** más lanzamientos de *mothy* y letras de otras franquicias y grupos.
+
+<a name="que-hay"></a>
+
+### ✨ Qué hay aquí
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎵 Palabra a palabra**<br />
+Tiempos trabajados con precisión para seguir las frases, pausas y matices vocales.
+
+</td>
+<td width="50%" valign="top">
+
+**🛠️ Creación y pulido**<br />
+Archivos hechos desde cero o corregidos a fondo sobre borradores previos para arreglar desfases, erratas o lecturas.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🌐 Traducción al castellano**<br />
+Adaptaciones cuidadas para sonar naturales y respetar el tono de cada tema.
+
+</td>
+<td valign="top">
+
+**🗂️ Estructura limpia**<br />
+Organización por artista o franquicia y álbum.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>❓ ¿Qué es un archivo <code>.ttml</code>?</b></summary>
+<br>
 
 **TTML** (*Timed Text Markup Language*) es un estándar basado en XML que, aplicado a la música, supera con creces al formato `.lrc` tradicional:
 
@@ -31,43 +141,20 @@ Biblioteca curada de letras sincronizadas **palabra a palabra en formato TTML** 
 - **🎤 Voces múltiples y coros:** Soporta etiquetas nativas para duetos (`v1` / `v2`) y voces de fondo (*background vocals* / `v1000`), diferenciando visualmente quién canta en cada momento.
 - **🌐 Traducciones y lecturas integradas:** Permite guardar la letra original, el *romaji* y la traducción en el mismo archivo sin romper la sincronización.
 
-### ✨ ¿Qué hay en este archivo?
-
-- **🎵 Sincronización palabra a palabra (`TTML`):** Tiempos trabajados con precisión para seguir las frases, pausas y matices vocales.
-- **🛠️ Creación y pulido:** Archivos hechos desde cero o corregidos a fondo sobre borradores previos para arreglar desfases, erratas o lecturas.
-- **🌐 Traducción al castellano:** Adaptaciones cuidadas para sonar naturales y respetar el tono de cada tema.
-- **🗂️ Estructura limpia:** Organización por artista o franquicia y álbum.
-
-<details>
-<summary><b>📚 Ver catálogo actual del repositorio</b></summary>
-<br>
-
-- **Bludgeoning Angel Dokuro-chan** — «Bokusatsu Tenshi Dokuro-chan» y «SURVIVE» (versión original y *Re-Mix Ver.*), de Chiba Saeko
-- **Call of the Night (Yofukashi no Uta)** — Temas de *Creepy Nuts* (5 pistas)
-- **Darling in the FranXX** — *Ending Theme Collection* e *insert songs*
-- **GIRLS und PANZER** — «Katyusha» (versión de Katyusha y Nonna)
-- **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou* y más lanzamientos
-- **mothy (Akuno-P)** — *Evils Theater* (álbum completo, 11 pistas), «Akuno Musume (Jazz Waltz Ver.)» y «Servant Of Evil» (versión en castellano de Miree)
-- **Orange Lounge** — «LOVE IS ORANGE» (versión original de *beatmania IIDX* y versión larga de *marble*)
-- **Saga DAYS (School Days)** — Repertorio vocal de la saga (34 pistas):
-  - *School Days OP*, *School Days ED+* y *School Days Vocal Album*
-  - *School Days Extras* *(carpeta recopilatoria para temas fuera de los tres discos principales: «Still I Love You ~Kuro Shinju ni Negai o~» de la ruta de Setsuna en School Days HQ, «Magical Heart Kokoro no Uta» del OVA Magical Heart Kokoro-chan, «Todokanu Omoi» de Sekai Days y «Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~» de Kotonohasama Days)*
-  - *Summer Days OST* (4 pistas vocales)
-  - *Cross Days OST* (6 pistas vocales)
-  - *Island Days OST* («Pradise ~Past Plus Parallel~», opening del juego de Nintendo 3DS)
-- **Próximamente:** más lanzamientos de *mothy* y letras de otras franquicias y grupos.
-
 </details>
 
+<a name="uso"></a>
 
-### 📖 Cómo usar estos archivos
+### 📖 Cómo usar los archivos
 
 1. Abre el archivo `.ttml` que quieras en el repositorio y pulsa en el botón **Download raw file** (o clic derecho en `Raw` → *Guardar como...*).
 2. **Para reproductores locales:** Guarda el `.ttml` en la misma carpeta que tu archivo de audio (`.flac`, `.alac`, `.wav`, `.mp3`, etc.) con el **mismo nombre exacto** que la canción.
 3. **Para visualizadores (como BetterLyrics):** Apunta tu carpeta local de letras en los ajustes de la aplicación para que cargue automáticamente los `.ttml` locales por encima de las fuentes online.
 4. **Versiones alternativas / *character covers*:** Si tienes versiones cantadas por otros personajes o mezclas que comparten exactamente el mismo *timing* y letra que la pista original (por ejemplo, los *character covers* de Sekai y Kotonoha en *School Days*), puedes vincular o duplicar el `.ttml` de la versión principal sin necesidad de un archivo aparte.
 
-#### 🔎 ¿No te sale el `.ttml`?
+<details>
+<summary><b>🔎 ¿No te sale el <code>.ttml</code>?</b></summary>
+<br>
 
 Aunque el **nombre del archivo** en este repositorio esté romajizado para facilitar la navegación, los **metadatos internos** del `.ttml` suelen estar en su **escritura nativa** (japonés, etc.) para que las aplicaciones de letras puedan emparejarlo automáticamente tanto en plataformas de *streaming* como en ripeos locales.
 
@@ -82,6 +169,10 @@ Sin embargo, a veces las plataformas de *streaming* o ciertos ripeos usan títul
 ```
 
 Si en tu reproductor o servicio de *streaming* la canción figura como `Torikago` o con otro nombre de álbum, solo tienes que igualar esos campos en el `.ttml` (o renombrar el archivo local para que coincida exactamente con tu pista) y guardar los cambios en **UTF-8**.
+
+</details>
+
+<a name="carpetas"></a>
 
 ### 🗂️ Estructura de carpetas
 
@@ -106,7 +197,9 @@ Si creas o mejoras `.ttml` en castellano y quieres sumarlos al archivo, puedes h
 - **Vía Issue (más sencilla):** Abre un **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** indicando **artista**, **canción**, **álbum** (y la versión/edición si hay varias) y adjunta o pega el archivo `.ttml` codificado en **UTF-8**.
 - **Vía Pull Request (si sabes usar Git):** Haz un *fork* del repositorio, añade o corrige los archivos respetando la estructura de carpetas y abre un **Pull Request** hacia `main`.
 
-#### 📋 Reglas y control de calidad
+<details>
+<summary><b>📋 Reglas y control de calidad</b></summary>
+<br>
 
 Todo envío se revisa antes de entrar al repositorio siguiendo estas normas:
 
@@ -118,11 +211,25 @@ Todo envío se revisa antes de entrar al repositorio siguiendo estas normas:
 - **🏷️ Créditos y transparencia:** Si has tomado como base un `.ttml` o sincronización previa de otro autor para pulirla o traducirla, indícalo en el Issue o PR para acreditar correctamente el trabajo original.
 - **📄 Formato válido:** Código XML/TTML limpio, bien estructurado y guardado en `UTF-8`.
 
+</details>
+
 > 🐛 **¿Hay algún error?** Si notas algún desfase, errata o fallo en alguna letra o traducción, abre un **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** y coméntamelo para solucionarlo. Después de todo, soy humano y puedo cometer algún error.
 
-> 🍎 **Tip para usuarios de Apple Music:** ¿Usas Apple Music y quieres tener en tu biblioteca música que no está disponible en su catálogo (como ocurre con *School Days* o *XX:me* en varios territorios)? Puedes importar tus propios ripeos en formato **`ALAC`** o **`MP3`** (además de `AAC`, `WAV` o `AIFF`; si los tienes en `FLAC`, conviértelos antes a `ALAC` para conservar la calidad sin pérdida) a través de la **aplicación de Apple Music para ordenador** (Windows o macOS). Con tu suscripción activa y teniendo marcada la opción **Sincronizar biblioteca** en los ajustes, Apple subirá las pistas a su nube sin coste adicional para que puedas escucharlas en todos tus dispositivos.
->
-> Aunque Apple Music no lee archivos `.ttml` externos de forma nativa, si reproduces esas pistas subidas desde Apple Music en **Windows (junto a BetterLyrics)** o en **Android (junto a AirLyrics)**, ambos visualizadores reconocerán la canción automáticamente y te mostrarán las letras sincronizadas de este repositorio (solo asegúrate de que las etiquetas de título, artista y álbum de tus archivos coincidan con los metadatos del `.ttml`). **De hecho, esto es justo lo que hago yo desde hace bastante tiempo y va genial.**
+<a name="apple"></a>
+
+### 🍎 Consejo para usuarios de Apple Music
+
+<details>
+<summary><b>Cómo tener en tu biblioteca música que Apple Music no ofrece, con su letra</b></summary>
+<br>
+
+¿Usas Apple Music y quieres tener en tu biblioteca música que no está disponible en su catálogo (como ocurre con *School Days* o *XX:me* en varios territorios)? Puedes importar tus propios ripeos en formato **`ALAC`** o **`MP3`** (además de `AAC`, `WAV` o `AIFF`; si los tienes en `FLAC`, conviértelos antes a `ALAC` para conservar la calidad sin pérdida) a través de la **aplicación de Apple Music para ordenador** (Windows o macOS). Con tu suscripción activa y teniendo marcada la opción **Sincronizar biblioteca** en los ajustes, Apple subirá las pistas a su nube sin coste adicional para que puedas escucharlas en todos tus dispositivos.
+
+Aunque Apple Music no lee archivos `.ttml` externos de forma nativa, si reproduces esas pistas subidas desde Apple Music en **Windows (junto a BetterLyrics)** o en **Android (junto a AirLyrics)**, ambos visualizadores reconocerán la canción automáticamente y te mostrarán las letras sincronizadas de este repositorio (solo asegúrate de que las etiquetas de título, artista y álbum de tus archivos coincidan con los metadatos del `.ttml`). **De hecho, esto es justo lo que hago yo desde hace bastante tiempo y va genial.**
+
+</details>
+
+<a name="legal"></a>
 
 ### ⚖️ Aviso legal y de derechos
 
@@ -136,9 +243,116 @@ Este repositorio **no aloja archivos de audio** ni reclama la autoría de las ob
 
 A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **BetterLyrics**) featuring **Spanish translations**, built from scratch or refined from existing sources against lossless audio (`FLAC` / `CD`) and open to contributions from the Spanish-speaking community.
 
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/synakuno/ttml-archive-es/imagenes/linea-en.png" width="760" alt="A sample line with romaji, every word on its own time, the Spanish translation, and a second voice below" />
+
+</div>
+
 > 💡 **Don't need Spanish translations?** Even though Spanish translations are a core part of the archive, anyone can still use the word-by-word timing and custom `TTML` enhancements simply by turning translations off in their player.
 
-### ❓ What is a `.ttml` file?
+**Contents:** [Use it without downloading anything](#automatic) · [Catalog](#catalog) · [What's inside](#inside) · [How to use the files](#usage) · [Folders](#folders) · [Contributing](#contribute) · [Apple Music](#apple-en) · [Compatible apps](#apps) · [Rights notice](#rights)
+
+<a name="automatic"></a>
+
+### ⚡ Use it without downloading anything
+
+Two of my projects have this archive built in. They show its lyrics **before any other source**, update them on their own when I publish a new file or a correction and, once downloaded, work offline.
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/synakuno/lyric-harbor"><img src="https://raw.githubusercontent.com/synakuno/lyric-harbor/main/docs/logo.png" width="84" alt="Lyric Harbor" /></a>
+
+**💻 [Lyric Harbor](https://github.com/synakuno/lyric-harbor)**<br />
+For Windows, as a BetterLyrics plugin
+
+[⬇️ Download](https://github.com/synakuno/lyric-harbor/releases/latest)
+
+</td>
+<td width="50%" valign="top" align="center">
+
+<a href="https://github.com/synakuno/AirLyrics-Plus"><img src="https://raw.githubusercontent.com/synakuno/AirLyrics-Plus/main/docs/plus/logo.png" width="84" alt="AirLyrics+" /></a>
+
+**📱 [AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)**<br />
+For Android, above any app
+
+[⬇️ Download](https://github.com/synakuno/AirLyrics-Plus/releases/latest)
+
+</td>
+</tr>
+</table>
+
+In both, it is on by default in Spanish; in other languages you turn it on in their settings. To see the lyrics in a floating island on Windows, add **[Lyric Island](https://github.com/synakuno/lyric-island)**.
+
+<a name="catalog"></a>
+
+### 📚 Catalog
+
+| Artist or series | Lyrics | What it includes |
+| :--- | :---: | :--- |
+| **[Bludgeoning Angel Dokuro-chan](https://github.com/synakuno/ttml-archive-es/tree/main/Bludgeoning%20Angel%20Dokuro-Chan)** | 3 | "Bokusatsu Tenshi Dokuro-chan" and "SURVIVE" (original and *Re-Mix Ver.*) by Chiba Saeko |
+| **[Call of the Night<br>(Yofukashi no Uta)](https://github.com/synakuno/ttml-archive-es/tree/main/Call%20of%20the%20Night)** | 5 | Songs by *Creepy Nuts* |
+| **[Darling in the FranXX](https://github.com/synakuno/ttml-archive-es/tree/main/Darling%20in%20the%20FranXX)** | 13 | *Ending Theme Collection* & insert songs |
+| **[GIRLS und PANZER](https://github.com/synakuno/ttml-archive-es/tree/main/GIRLS%20und%20PANZER)** | 1 | "Katyusha" (Katyusha & Nonna version) |
+| **[MALICE MIZER](https://github.com/synakuno/ttml-archive-es/tree/main/MALICE%20MIZER)** | 19 | *La Meilleur Selection*, *Bara no Seidou*, and additional releases |
+| **[mothy (Akuno-P)](https://github.com/synakuno/ttml-archive-es/tree/main/mothy)** | 13 | *Evils Theater* (full album, 11 tracks), "Akuno Musume (Jazz Waltz Ver.)", and "Servant Of Evil" (Miree's Spanish version) |
+| **[Orange Lounge](https://github.com/synakuno/ttml-archive-es/tree/main/Orange%20Lounge)** | 2 | "LOVE IS ORANGE" (original *beatmania IIDX* version and long version from *marble*) |
+| **[Saga DAYS<br>(School Days)](https://github.com/synakuno/ttml-archive-es/tree/main/Saga%20DAYS%20%28School%20Days%29)** | 34 | Vocal repertoire of the saga: *School Days*, *Summer Days*, *Cross Days*, *Island Days*, and more |
+
+<details>
+<summary><b>View the Saga DAYS in detail</b></summary>
+<br>
+
+- *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
+- *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ, "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA, "Todokanu Omoi" from Sekai Days, and "Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~" from Kotonohasama Days)*
+- *Summer Days OST* (4 vocal tracks)
+- *Cross Days OST* (6 vocal tracks)
+- *Island Days OST* ("Pradise ~Past Plus Parallel~", opening theme of the Nintendo 3DS game)
+
+</details>
+
+> 🔜 **Coming soon:** more releases by *mothy*, plus tracks from other franchises and groups.
+
+<a name="inside"></a>
+
+### ✨ What's inside
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎵 Word by word**<br />
+Carefully timed lines and words aligned to follow vocals and phrasing.
+
+</td>
+<td width="50%" valign="top">
+
+**🛠️ Creation & refinement**<br />
+Tracks authored from scratch or polished over existing drafts to fix timing, lyric, or reading issues.
+
+</td>
+</tr>
+<tr>
+<td valign="top">
+
+**🌐 Spanish translations**<br />
+Crafted to sound natural and stay true to each song's tone.
+
+</td>
+<td valign="top">
+
+**🗂️ Clean structure**<br />
+Files organized by artist or series/franchise and album.
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>❓ What is a <code>.ttml</code> file?</b></summary>
+<br>
 
 **TTML** (*Timed Text Markup Language*) is an XML-based standard that goes far beyond classic `.lrc` lyric files:
 
@@ -146,42 +360,20 @@ A curated library of **word-by-word `TTML` lyrics** (primarily aimed at **Better
 - **🎤 Multi-singer & background vocals:** Native support for duets (`v1` / `v2`) and background vocals (`v1000`), keeping overlapping lines visually distinct.
 - **🌐 Built-in translations & readings:** Keeps original lyrics, *romaji*, and translations inside a single cleanly structured file.
 
-### ✨ What's Inside
-
-- **🎵 Word-by-word `TTML` sync:** Carefully timed lines and words aligned to follow vocals and phrasing.
-- **🛠️ Creation & refinement:** Tracks authored from scratch or polished over existing drafts to fix timing, lyric, or reading issues.
-- **🌐 Spanish translations:** Translations crafted to sound natural and stay true to each song's tone.
-- **🗂️ Clean structure:** Files organized by artist or series/franchise and album.
-
-<details>
-<summary><b>📚 View current repository catalog</b></summary>
-<br>
-
-- **Bludgeoning Angel Dokuro-chan** — "Bokusatsu Tenshi Dokuro-chan" and "SURVIVE" (original and *Re-Mix Ver.*) by Chiba Saeko
-- **Call of the Night (Yofukashi no Uta)** — Songs by *Creepy Nuts* (5 tracks)
-- **Darling in the FranXX** — *Ending Theme Collection* & insert songs
-- **GIRLS und PANZER** — "Katyusha" (Katyusha & Nonna version)
-- **MALICE MIZER** — *La Meilleur Selection*, *Bara no Seidou*, and additional releases
-- **mothy (Akuno-P)** — *Evils Theater* (full album, 11 tracks), "Akuno Musume (Jazz Waltz Ver.)", and "Servant Of Evil" (Miree's Spanish version)
-- **Orange Lounge** — "LOVE IS ORANGE" (original *beatmania IIDX* version and long version from *marble*)
-- **Saga DAYS (School Days)** — Vocal repertoire of the saga (34 tracks):
-  - *School Days OP*, *School Days ED+*, and *School Days Vocal Album*
-  - *School Days Extras* *(custom folder for tracks outside the three main releases: "Still I Love You ~Kuro Shinju ni Negai o~" from Setsuna's route in School Days HQ, "Magical Heart Kokoro no Uta" from the Magical Heart Kokoro-chan OVA, "Todokanu Omoi" from Sekai Days, and "Zettai! Jiyuushin!! Kotonohasama ~Sono Ureita Yokogao~" from Kotonohasama Days)*
-  - *Summer Days OST* (4 vocal tracks)
-  - *Cross Days OST* (6 vocal tracks)
-  - *Island Days OST* ("Pradise ~Past Plus Parallel~", opening theme of the Nintendo 3DS game)
-- **Coming soon:** more releases by *mothy*, plus tracks from other franchises and groups.
-
 </details>
 
-### 📖 How to Use
+<a name="usage"></a>
+
+### 📖 How to use the files
 
 1. Open the desired `.ttml` file in this repository and click **Download raw file** (or right-click `Raw` → *Save link as...*).
 2. **For local players:** Place the `.ttml` file in the same folder as your audio track (`.flac`, `.alac`, `.wav`, etc.) using the **exact same filename**.
 3. **For visualizers (such as BetterLyrics):** Set your local lyrics directory in the app's settings so your local `.ttml` files take priority over online sources.
 4. **Alternative versions / character covers:** If you have character-sung covers or mixes that share the exact same timing and lyrics as the main track (such as the Sekai and Kotonoha character covers in *School Days*), you can link or duplicate the main track's `.ttml` file directly.
 
-#### 🔎 Can't get the `.ttml` to show up?
+<details>
+<summary><b>🔎 Can't get the <code>.ttml</code> to show up?</b></summary>
+<br>
 
 Even though **filenames** in this repository are romanized for easier browsing, the **internal metadata** inside each `.ttml` file is usually kept in its **native script** (Japanese, etc.) so lyric apps can automatically match it across both streaming platforms and local rips.
 
@@ -197,7 +389,11 @@ However, streaming services and certain rips sometimes use different titles, art
 
 If your player or streaming platform lists the track as `Torikago` or uses a different album title, simply match those fields inside the `.ttml` (or rename the local file to match your audio track exactly) and save it in **UTF-8**.
 
-### 🗂️ Folder Structure
+</details>
+
+<a name="folders"></a>
+
+### 🗂️ Folder structure
 
 Organization adapts to the release type: grouped by **artist** for standard discographies, or by **series / franchise** for anime, game, and visual novel soundtracks.
 
@@ -211,14 +407,18 @@ ttml-archive-es/
         └── 01 - Track.ttml
 ```
 
-### 🤝 Submitting Contributions
+<a name="contribute"></a>
+
+### 🤝 Submitting contributions
 
 If you create or improve `.ttml` files in Spanish and want to share them here, you can submit them in either of two ways:
 
 - **Via Issue (easiest):** Open an **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** stating the **artist**, **song**, **album** (plus the specific version/edition if applicable), and attach or paste the `.ttml` file encoded in **UTF-8**.
 - **Via Pull Request (if you use Git):** Fork the repository, add or update the files following the folder structure, and open a **Pull Request** targeting `main`.
 
-#### 📋 Rules & Quality Control
+<details>
+<summary><b>📋 Rules & quality control</b></summary>
+<br>
 
 Every submission is reviewed before being merged into the repository under these guidelines:
 
@@ -230,13 +430,27 @@ Every submission is reviewed before being merged into the repository under these
 - **🏷️ Credits & transparency:** If you built upon an existing `.ttml` or timing file from another author to refine or translate it, please mention it in the Issue or PR so proper credit can be given.
 - **📄 Valid format:** Clean, well-formed `TTML`/XML encoded in `UTF-8`.
 
+</details>
+
 > 🐛 **Found an error?** If you spot any timing drift, typo, or translation mistake, please open an **[Issue](https://github.com/synakuno/ttml-archive-es/issues)** and let me know so I can fix it. After all, I'm only human and I can make mistakes too.
 
-> 🍎 **Tip for Apple Music users:** Using Apple Music and want to add tracks missing from its streaming catalog (such as *School Days* or *XX:me* in several regions)? You can import your own rips in **`ALAC`** or **`MP3`** format (as well as `AAC`, `WAV`, or `AIFF`—if your files are in `FLAC`, convert them to `ALAC` first to keep lossless quality) through the **Apple Music desktop app** (Windows or macOS). With an active subscription and **Sync Library** enabled in settings, Apple will upload those tracks to your cloud library at no extra cost so you can stream or download them across all your devices.
->
-> Even though Apple Music does not natively load external `.ttml` files on its own, playing those cloud-uploaded tracks via Apple Music on **Windows (with BetterLyrics)** or **Android (with AirLyrics)** allows both visualizers to detect the track automatically and display the synced lyrics from this archive—just make sure your files' title, artist, and album tags match the `.ttml` metadata. **In fact, this is the exact setup I've been using myself for quite a while, and it works great.**
+<a name="apple-en"></a>
 
-### ⚖️ Rights Notice
+### 🍎 Tip for Apple Music users
+
+<details>
+<summary><b>How to have music that Apple Music does not offer in your library, with its lyrics</b></summary>
+<br>
+
+Using Apple Music and want to add tracks missing from its streaming catalog (such as *School Days* or *XX:me* in several regions)? You can import your own rips in **`ALAC`** or **`MP3`** format (as well as `AAC`, `WAV`, or `AIFF`—if your files are in `FLAC`, convert them to `ALAC` first to keep lossless quality) through the **Apple Music desktop app** (Windows or macOS). With an active subscription and **Sync Library** enabled in settings, Apple will upload those tracks to your cloud library at no extra cost so you can stream or download them across all your devices.
+
+Even though Apple Music does not natively load external `.ttml` files on its own, playing those cloud-uploaded tracks via Apple Music on **Windows (with BetterLyrics)** or **Android (with AirLyrics)** allows both visualizers to detect the track automatically and display the synced lyrics from this archive—just make sure your files' title, artist, and album tags match the `.ttml` metadata. **In fact, this is the exact setup I've been using myself for quite a while, and it works great.**
+
+</details>
+
+<a name="rights"></a>
+
+### ⚖️ Rights notice
 
 This repository **does not host audio files** and does not claim ownership of the original songs, which belong to their respective composers, performers, and labels. Terms apply to the synchronization and translation work collected here.
 
@@ -244,27 +458,47 @@ This repository **does not host audio files** and does not claim ownership of th
 
 <a name="apps"></a>
 
-## 📱 Apps compatibles / Compatible Apps
+## 📱 Apps compatibles / Compatible apps
 
-> 🔎 *Los archivos de este repositorio llevan la traducción (`x-translation`), el romaji (`x-roman`) y las voces (`ttm:agent`) dentro de cada línea, y no todas las apps leen las tres cosas. Lista revisada en diciembre de 2026 a partir del código o la documentación de cada app.* / *Files in this repository carry the translation (`x-translation`), romaji (`x-roman`), and vocals (`ttm:agent`) inside each line, and not every app reads all three. List reviewed in December 2026 from each app's code or documentation.*
->
-> 💡 *Las aplicaciones y plugins listados a continuación permiten cargar archivos `.ttml` locales directamente desde tu dispositivo o servidor personal.* / *The apps and plugins listed below support loading local `.ttml` files directly from your device or personal server.*
+Los archivos llevan la traducción (`x-translation`), el *romaji* (`x-roman`) y las voces (`ttm:agent`) dentro de cada línea, y no todas las apps leen las tres cosas. Lista revisada en diciembre de 2026 a partir del código o la documentación de cada app; Lyric Harbor, añadido en enero de 2027.  
+*Files carry the translation, romaji, and vocals inside each line, and not every app reads all three. List reviewed in December 2026 from each app's code or documentation; Lyric Harbor added in January 2027.*
 
-<details open>
-<summary><b>🇪🇸 Español — Ver apps compatibles con .ttml local (PC y Android)</b></summary>
+| App | Sistema / System | Automático / Automatic | Palabra a palabra / Word by word | Traducción / Translation | Romaji | Voces / Vocals |
+| :--- | :--- | :---: | :---: | :---: | :---: | :---: |
+| **[AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)** ⭐ | Android | ✅ | ✅ | ✅ | ✅ | ✅ |
+| **[BetterLyrics](https://github.com/jayfunc/BetterLyrics)** + **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** ⭐ | Windows | ✅ | ✅ | ✅ | ✅ | ✅ |
+| BetterLyrics | Windows | ❌ | ✅ | ✅ | ✅ | ✅ |
+| yourLyrics | Windows · macOS · Linux · Android | ❌ | ✅ | ✅ | ✅ | 🟡 |
+| AMLL | Windows · macOS · Linux | ❌ | ✅ | ✅ | ✅ | ✅ |
+| Klyrics | foobar2000 | ❌ | ✅ | ✅ | ✅ | – |
+| Salt Player for Windows | Windows · Linux | ❌ | 🟡 | 🟡 | – | 🟡 |
+| AirLyrics | Android | ❌ | ✅ | ✅ | ❌ | ❌ |
+| Symfonium | Android | ❌ | ✅ | ✅ | ❌ | ✅ |
+| Booming Music | Android | ❌ | ✅ | 🟡 | ❌ | ✅ |
+| Salt Player | Android | ❌ | ✅ | ✅ | ✅ | 🟡 |
+| Gramophone | Android | ❌ | ✅ | 🟡 | 🟡 | ✅ |
+
+<sub>⭐ Recomendado / Recommended · ✅ Sí / Yes · 🟡 Con matices, explicados abajo / Partly, see below · ❌ No · – Sin confirmar / Not confirmed<br />**Automático:** carga este repositorio por su cuenta. Las demás abren los `.ttml` que descargues. / **Automatic:** it loads this repository on its own. The rest open the `.ttml` files you download.</sub>
+
+### 🇪🇸 En detalle
+
+<details>
+<summary><b>💻 PC (Windows, macOS y Linux)</b></summary>
 <br>
-
-#### 💻 PC (Windows / macOS / Linux)
 
 | App / Plugin | ✅ Pros | ⚠️ Contras | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recomendado)* | • Soporte nativo para carpetas locales de `.ttml` con prioridad sobre fuentes online.<br>• Compatible por completo con el formato de este repositorio: palabra a palabra, traducción, *romaji* (`x-roman`) y separación de voces (`v1`, `v2`, `v1000`).<br>• Visualizador moderno en WinUI3/Win2D con animaciones fluidas estilo Apple Music, desenfoque dinámico y sincronización automática vía SMTC (funciona junto a Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• Con mi plugin **[Lyric Island](https://github.com/synakuno/lyric-island)**, la letra también se ve en una isla flotante sobre el escritorio. | • Exclusivo de Windows 10/11.<br>• No es un reproductor de audio independiente, sino un visualizador externo.<br>• Requiere configurar manualmente la ruta de tu carpeta local de letras y que los metadatos o nombres de archivo coincidan. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **BetterLyrics** *(Recomendado)* | • Soporte nativo para carpetas locales de `.ttml` con prioridad sobre fuentes online.<br>• Compatible por completo con el formato de este repositorio: palabra a palabra, traducción, *romaji* (`x-roman`) y separación de voces (`v1`, `v2`, `v1000`).<br>• Visualizador moderno en WinUI3/Win2D con animaciones fluidas estilo Apple Music, desenfoque dinámico y sincronización automática vía SMTC (funciona junto a Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• Con mi plugin **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** se vincula automáticamente con este repositorio: no hay que descargar ni configurar nada.<br>• Con mi plugin **[Lyric Island](https://github.com/synakuno/lyric-island)**, la letra también se ve en una isla flotante sobre el escritorio. | • Exclusivo de Windows 10/11.<br>• No es un reproductor de audio independiente, sino un visualizador externo.<br>• Sin Lyric Harbor, hay que configurar a mano la ruta de tu carpeta local de letras. Los metadatos o nombres de archivo tienen que coincidir. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
 | **yourLyrics** | • **La opción más directa en macOS y Linux**, y también funciona en Windows. Gratuito y de código abierto.<br>• Muestra la letra de lo que suena en Spotify, Apple Music, el navegador u otro reproductor.<br>• Lee la traducción, el *romaji* y las voces (`v1`/`v2`) de los `.ttml` de este repositorio, palabra por palabra. | • El `.ttml` se añade canción por canción; la app lo recuerda.<br>• Trata los coros (`v1000`) como otra voz, sin centrarlos.<br>• En Linux necesita Qt 6.8 o posterior. | [GitHub](https://github.com/nurislamaibekuly/yourLyrics) |
 | **Apple Music-like Lyrics (AMLL)** | • Motor de letras de referencia: lee por completo el formato de este repositorio, con duetos (`v1`/`v2`), coros (`v1000`), *romaji* y traducción.<br>• Lo usan plugins para otros reproductores (BetterNCM, Spicetify) y [AMLL Player](https://github.com/amll-dev/amll-player), una app de escritorio que abre audio y letras locales. | • Es un motor, no una app de «instalar y listo».<br>• AMLL Player aún no tiene versión estable: solo hay compilaciones de desarrollo.<br>• En Windows, BetterLyrics cubre lo mismo sin configuración técnica. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
 | **Salt Player for Windows (SPW)** | • Reproductor de audio local completo para Windows y Linux, con interfaz inspirada en Apple Music y letra flotante en el escritorio.<br>• Con el mod gratuito [SPW Duet Lyrics](https://github.com/Kifranei/spw-duet-lyrics) lee `.ttml` locales palabra por palabra, con traducción y voces a cada lado (`v1`/`v2`). | • Software propietario y de pago.<br>• **Sin ese mod no lee archivos `.ttml` externos.** | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
 | **Klyrics (`foo_klyrics`)** | • Componente de **foobar2000** para Windows y macOS que lee archivos `.ttml` locales.<br>• Karaoke palabra por palabra, con traducción y *romaji* que se activan por separado.<br>• Panel integrado, letra flotante en el escritorio y letra en la barra de tareas de Windows. | • Exclusivo de foobar2000.<br>• Su documentación no menciona la separación de voces (`v1`/`v2`).<br>• Gratuito, pero su código no es público. | [GitHub](https://github.com/hehelp/klyrics) |
 
-#### 🤖 Android
+</details>
+
+<details>
+<summary><b>🤖 Android</b></summary>
+<br>
 
 | App | ✅ Pros | ⚠️ Contras | Repo / Web |
 | :--- | :--- | :--- | :---: |
@@ -278,21 +512,25 @@ This repository **does not host audio files** and does not claim ownership of th
 
 </details>
 
-<details open>
-<summary><b>🇬🇧 English — View compatible apps with local .ttml support (PC & Android)</b></summary>
-<br>
+### 🇬🇧 In detail
 
-#### 💻 PC (Windows / macOS / Linux)
+<details>
+<summary><b>💻 PC (Windows, macOS, and Linux)</b></summary>
+<br>
 
 | App / Plugin | ✅ Pros | ⚠️ Cons | Repo / Web |
 | :--- | :--- | :--- | :---: |
-| **BetterLyrics** *(Recommended)* | • Native support for local `.ttml` folders overriding online sources.<br>• Fully compatible with this archive's format: word-by-word sync, translations, *romaji* (`x-roman`), and vocal agent separation (`v1`, `v2`, `v1000`).<br>• Modern WinUI3/Win2D visualizer with smooth Apple Music-style animations, dynamic blur, and automatic SMTC sync (works alongside Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• With my **[Lyric Island](https://github.com/synakuno/lyric-island)** plugin, lyrics also appear in a floating island on your desktop. | • Exclusive to Windows 10/11.<br>• Acts as an external lyric visualizer rather than a standalone audio player.<br>• Requires manually pointing to your local lyrics directory and matching track metadata or filenames. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
+| **BetterLyrics** *(Recommended)* | • Native support for local `.ttml` folders overriding online sources.<br>• Fully compatible with this archive's format: word-by-word sync, translations, *romaji* (`x-roman`), and vocal agent separation (`v1`, `v2`, `v1000`).<br>• Modern WinUI3/Win2D visualizer with smooth Apple Music-style animations, dynamic blur, and automatic SMTC sync (works alongside Apple Music, Spotify, foobar2000, MusicBee, etc.).<br>• With my **[Lyric Harbor](https://github.com/synakuno/lyric-harbor)** plugin, it is automatically linked to this repository: there is nothing to download or set up.<br>• With my **[Lyric Island](https://github.com/synakuno/lyric-island)** plugin, lyrics also appear in a floating island on your desktop. | • Exclusive to Windows 10/11.<br>• Acts as an external lyric visualizer rather than a standalone audio player.<br>• Without Lyric Harbor, you have to point it to your local lyrics directory by hand. Track metadata or filenames have to match. | [GitHub](https://github.com/jayfunc/BetterLyrics) |
 | **yourLyrics** | • **The most direct option on macOS and Linux**, and it also works on Windows. Free and open source.<br>• Shows lyrics for whatever is playing in Spotify, Apple Music, the browser, or another player.<br>• Reads the translation, *romaji*, and vocals (`v1`/`v2`) in this archive's `.ttml` files, word by word. | • `.ttml` files are added song by song; the app remembers them.<br>• Treats choruses (`v1000`) as another voice instead of centering them.<br>• On Linux it needs Qt 6.8 or later. | [GitHub](https://github.com/nurislamaibekuly/yourLyrics) |
 | **Apple Music-like Lyrics (AMLL)** | • Reference lyrics engine: it fully reads this archive's format, with duets (`v1`/`v2`), choruses (`v1000`), *romaji*, and translations.<br>• Used by plugins for other players (BetterNCM, Spicetify) and by [AMLL Player](https://github.com/amll-dev/amll-player), a desktop app that opens local audio and lyrics. | • It is an engine, not a plug-and-play app.<br>• AMLL Player has no stable release yet, only development builds.<br>• On Windows, BetterLyrics covers the same ground without a technical setup. | [GitHub](https://github.com/amll-dev/applemusic-like-lyrics) |
 | **Salt Player for Windows (SPW)** | • Full-featured local audio player for Windows and Linux, with an Apple Music-inspired interface and floating desktop lyrics.<br>• With the free [SPW Duet Lyrics](https://github.com/Kifranei/spw-duet-lyrics) mod, it reads local `.ttml` files word by word, with translation and vocals on each side (`v1`/`v2`). | • Proprietary paid software.<br>• **Without that mod, it does not read external `.ttml` files.** | [Steam](https://store.steampowered.com/app/3009140/Salt_Player/) |
 | **Klyrics (`foo_klyrics`)** | • **foobar2000** component for Windows and macOS that reads local `.ttml` files.<br>• Word-by-word karaoke, with translation and *romaji* that can be toggled separately.<br>• Embedded panel, floating desktop lyrics, and lyrics on the Windows taskbar. | • Exclusive to foobar2000.<br>• Its documentation does not mention vocal separation (`v1`/`v2`).<br>• Free, but its source code is not public. | [GitHub](https://github.com/hehelp/klyrics) |
 
-#### 🤖 Android
+</details>
+
+<details>
+<summary><b>🤖 Android</b></summary>
+<br>
 
 | App | ✅ Pros | ⚠️ Cons | Repo / Web |
 | :--- | :--- | :--- | :---: |
@@ -306,17 +544,17 @@ This repository **does not host audio files** and does not claim ownership of th
 
 </details>
 
-<details>
-<summary><b>🛠️ Editores recomendados / Recommended TTML Editors</b></summary>
-<br>
+### 🛠️ Editores recomendados / Recommended editors
 
 - **[AMLL TTML Tool](https://github.com/amll-dev/amll-ttml-tool)** — Editor especializado en sincronización por sílabas/palabras en formato TTML con vista previa en tiempo real. / *Dedicated syllable & word-level TTML sync editor with real-time preview.*
 - **[Better Lyrics Composer](https://github.com/better-lyrics/composer)** — Editor visual con línea de tiempo sobre forma de onda, separación vocal y exportación a TTML. / *Visual editor featuring a waveform timeline, vocal separation, and TTML export.*
 
-</details>
-
 ---
 
 <div align="center">
-<sub>Maintained by <a href="https://github.com/synakuno">synakuno</a> · Also check out <a href="https://github.com/synakuno/cover-art-archive">cover-art-archive</a></sub>
+
+**[⚓ Lyric Harbor](https://github.com/synakuno/lyric-harbor)** · **[🏝️ Lyric Island](https://github.com/synakuno/lyric-island)** · **[📱 AirLyrics+](https://github.com/synakuno/AirLyrics-Plus)** · **[🖼️ cover-art-archive](https://github.com/synakuno/cover-art-archive)**
+
+<sub>Hecho con cariño por / Maintained by <a href="https://github.com/synakuno">synakuno</a></sub>
+
 </div>
